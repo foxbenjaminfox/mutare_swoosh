@@ -1,7 +1,7 @@
 defmodule Mutare.Swoosh.MixProject do
   use Mix.Project
 
-  @version "0.2.1"
+  @version "0.3.0"
   @source_url "https://github.com/foxbenjaminfox/mutare_swoosh"
 
   def project do
@@ -54,7 +54,7 @@ defmodule Mutare.Swoosh.MixProject do
       #
       # The isolated Mix project in integration/ exercises real Swoosh. The unit
       # suite defines stand-ins under the real module names for import resolution.
-      {:mutare, "~> 0.5.0"},
+      {:mutare, "~> 0.6.0"},
       {:credo, "~> 1.7", only: [:dev, :test], runtime: false},
       {:dialyxir, "~> 1.4", only: [:dev, :test], runtime: false},
       {:ex_doc, "~> 0.34", only: :dev, runtime: false}

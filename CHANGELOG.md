@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-21
+
 ### Added
 
 - Provider-option mutants drop individual entries from literal `provider_options:` maps in `new/1`.
@@ -18,6 +20,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   `new/1` call when both hold distinct literal single mailboxes, so the mutant keeps a valid
   sender. The swap carries both the `from` and `reply_to` ignore labels. Reply-to removal
   still applies to calls and options.
+- Requires Mutare 0.6 (`{:mutare, "~> 0.6.0"}`).
 
 ### Removed
 
@@ -103,7 +106,8 @@ Initial release.
 - `Mutare.Swoosh.all/0` for splicing all families into a `:mutators` list;
   `Mutare.Swoosh.all/1` to configure the deliver family's `mailer:` in place.
 
-[Unreleased]: https://github.com/foxbenjaminfox/mutare_swoosh/compare/v0.2.1...HEAD
+[Unreleased]: https://github.com/foxbenjaminfox/mutare_swoosh/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/foxbenjaminfox/mutare_swoosh/compare/v0.2.1...v0.3.0
 [0.2.1]: https://github.com/foxbenjaminfox/mutare_swoosh/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/foxbenjaminfox/mutare_swoosh/compare/v0.1.1...v0.2.0
 [0.1.1]: https://github.com/foxbenjaminfox/mutare_swoosh/compare/v0.1.0...v0.1.1
